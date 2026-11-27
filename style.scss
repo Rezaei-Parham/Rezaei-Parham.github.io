@@ -282,6 +282,18 @@ html[data-theme="dark"] .theme-toggle__icon--moon { display: block; }
 
 .opening-summary { max-width: 52ch; font-size: 0.98rem; }
 
+.opening-summary a {
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+}
+
+.opening-summary a:hover,
+.opening-summary a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
 .opening-links {
   display: flex;
   gap: 24px;
